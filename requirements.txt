@@ -1,0 +1,7 @@
+Django==1.11.17
+celery==4.4.7
+importlib-metadata==4.13.0
+requests==2.31.0
+gunicorn==23.0
+redis==5.0.8
+psycopg2==2.9.9
